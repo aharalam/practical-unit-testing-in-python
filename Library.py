@@ -10,5 +10,7 @@ class Library:
         
         self.copies_available = self.copies_available - 1
         
+        return True
+        
 if __name__ == '__main__':
     Library(3)
